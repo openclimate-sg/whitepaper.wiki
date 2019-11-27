@@ -5,7 +5,7 @@ The proposed solution outlined below attempts to economically disincentivise bad
 ## Scope
 PreciDatos is a data reporting system to ensure validity (i.e., data is complete and in a good format) and truthfulness (i.e., data was not corrupted by the reporter) of the data. In itself, PreciDatos does not incentivise commitments, nor does it check for commitment fulfillment or anything. Its expected output is simply to have an auditable verified dataset.
 
-Datasets may be of any type, e.g., emissions, energy production, cleanups etc. We discuss specific use cases [here](wiki/PreciDatos-use-cases).
+Datasets may be of any type, e.g., emissions, energy production, cleanups etc. We discuss specific use cases [here](https://github.com/openclimate-sg/whitepaper/wiki/PreciDatos-use-cases).
 
 ## Reporting
 
