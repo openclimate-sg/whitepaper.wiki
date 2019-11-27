@@ -3,7 +3,7 @@
 The proposed solution outlined below attempts to economically disincentivise bad-faith actors, and economically incentivise good-faith actors. Further to this, the proposed solution also aims to support a wide variety of different use cases, as well as number of actors.
 
 ## Scope
-PreciDatos is a data reporting system to ensure validity (i.e., data is complete and in a good format) and truthfulness (i.e., data was not corrupted by the reporter) of the data. In itself, PreciDatos does not incentivise commitments, nor does it check for commitment fulfillment or anything. Its expected output is simply to have an auditable verified dataset.
+PreciDatos is a data reporting system to ensure validity (i.e., data is complete and in a good format) and truthfulness (i.e., data was not corrupted by the reporter) of the data. In itself, PreciDatos does not incentivise commitments, nor does it check for commitment fulfillment or anything. Its expected output is simply to have an auditably verified dataset.
 
 Datasets may be of any type, e.g., emissions, energy production, cleanups etc. We discuss specific use cases [here](https://github.com/openclimate-sg/whitepaper/wiki/PreciDatos-use-cases).
 
@@ -17,6 +17,8 @@ An actor submits a report by committing to the following pieces:
 - Committee members
 
 Ideally, the stake should broadly correspond to the amount and granularity of the data: larger reports take longer to process or find flaws, while in the worst case of fraudulent data reports investigations are more costly.
+
+To incentivise the use of PreciDatos by actors, we advocate for the payment of some form of interest on the stake, given out to honest reporters and validators. Modalities of interest payment however are not part of the core specifications of PreciDatos. We thus expand on them in a [separate note](https://github.com/openclimate-sg/whitepaper/wiki/Paying-out-rewards-on-stakes).
 
 The actor commits to the report by digitally signing it on the blockchain.
 
