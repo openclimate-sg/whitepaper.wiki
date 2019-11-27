@@ -22,6 +22,12 @@ To incentivise the use of PreciDatos by actors, we advocate for the payment of s
 
 The actor commits to the report by digitally signing it on the blockchain.
 
+### Expected outcomes
+
+- The stake of **honest, committed data reporters** uploading well-formed correct data is returned, potentially with interest.
+- The stake of **honest, uncommitted data reporters** uploading ill-formed correct data is used to incentivise standardisation by validators. Whatever is left is returned.
+- The stake of **dishonest data reporters** uploading incorrect data is slashed and used to pay for whistleblowers and investigations into the challenging claims.
+
 ### Standardised data format
 We define ideal standard data format for each report type. Note that companies may decide to not follow the standard data format, using their staked funds or potential reward to pay for standardisation.
 
