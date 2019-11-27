@@ -1,5 +1,3 @@
-# PreciDatos use cases
-
 ## Incentivising increased commitment
 
 Verified reports generated via PreciDatos can be checked against company commitments. We may want to reward implementing commitments the way we reward good data reporting: companies put up a stake which is returned back with interests for fulfillment.
