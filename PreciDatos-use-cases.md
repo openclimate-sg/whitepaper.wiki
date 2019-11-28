@@ -73,5 +73,5 @@ The cleanup flow is as follows:
 
 In these scenarios, what is evident is that there needs to be some checks and balances.
 
-A means for the organisation’s reported amount to be challenged
-A means for the organisation to prove its reported amount
+- A means for the organisation’s reported amount to be challenged
+- A means for the organisation to prove its reported amount
